@@ -1,26 +1,71 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: 0 0% 100%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 11%;
+  --primary: 175 84% 34%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 213 27% 84%;
+  --secondary-foreground: 222 47% 11%;
+  --muted: 210 40% 96%;
+  --muted-foreground: 215 16% 47%;
+  --accent: 199 89% 48%;
+  --accent-foreground: 222 47% 11%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --success: 142 72% 29%;
+  --success-foreground: 0 0% 100%;
+  --border: 214 32% 91%;
+  --input: 214 32% 91%;
+  --ring: 199 89% 48%;
+  --chart-1: 199 89% 48%;
+  --chart-2: 175 84% 34%;
+  --chart-3: 277 83% 47%;
+  --chart-4: 43 96% 56%;
+  --chart-5: 12 76% 61%;
+  --radius: 0.75rem;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.dark {
+  --background: 222 47% 5%;
+  --foreground: 210 40% 98%;
+  --card: 222 47% 7%;
+  --card-foreground: 210 40% 98%;
+  --popover: 222 47% 7%;
+  --popover-foreground: 210 40% 98%;
+  --primary: 175 84% 44%;
+  --primary-foreground: 222 47% 7%;
+  --secondary: 215 25% 18%;
+  --secondary-foreground: 210 40% 98%;
+  --muted: 215 25% 18%;
+  --muted-foreground: 217 14% 68%;
+  --accent: 199 89% 58%;
+  --accent-foreground: 222 47% 7%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 210 40% 98%;
+  --success: 142 72% 34%;
+  --success-foreground: 210 40% 98%;
+  --border: 215 25% 18%;
+  --input: 215 25% 18%;
+  --ring: 199 89% 58%;
+  --chart-1: 199 89% 58%;
+  --chart-2: 175 84% 44%;
+  --chart-3: 277 83% 57%;
+  --chart-4: 43 96% 66%;
+  --chart-5: 12 76% 71%;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  @apply border-border;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  @apply bg-background text-foreground;
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
 }
